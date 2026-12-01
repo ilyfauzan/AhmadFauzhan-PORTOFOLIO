@@ -72,19 +72,9 @@ const projects: Project[] = [
     role: "Full-Stack Developer",
     github: "https://github.com/ilyfauzan/Mini-Ecommerce",
   },
-  {
-    id: 7,
-    title: "Landing Page NFT",
-    description: "Antarmuka landing page responsif bertema Web3 yang menyajikan pengenalan ekosistem NFT serta tata cara pemesanan aset digital secara terarah.",
-    tech: ["HTML5", "CSS3", "JavaScript"],
-    category: "Frontend",
-    role: "UI Developer",
-    github: "https://github.com/ilyfauzan/ilyfauzan.github.io",
-    demo: "https://ilyfauzan.github.io",
-  },
 ];
 
-const categories = ["Semua", "Web Dev", "AI & ML", "Frontend"];
+const categories = ["Semua", "Web Dev", "AI & ML"];
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState("Semua");
