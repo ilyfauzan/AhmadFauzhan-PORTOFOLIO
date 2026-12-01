@@ -20,6 +20,15 @@ interface Project {
 const projects: Project[] = [
   {
     id: 1,
+    title: "Karirku",
+    description: "Agregator lowongan magang dan fresh graduate yang mengumpulkan data dari LinkedIn Guest API, portal karir, dan kurasi komunitas ke dalam satu dashboard dengan filter cepat, pencocokan profil, serta pelacak lamaran lokal.",
+    tech: ["Node.js", "JavaScript", "HTML5", "CSS3", "REST API"],
+    category: "Web Dev",
+    role: "Full-Stack Developer",
+    github: "https://github.com/ilyfauzan/karirku",
+  },
+  {
+    id: 2,
     title: "Cegah Grooming (AI-Based)",
     description: "Sistem deteksi dini online grooming yang menganalisis alur percakapan digital secara kontekstual untuk mengenali indikasi manipulasi predator terhadap anak.",
     tech: ["Python", "Natural Language Processing", "Machine Learning", "Web Architecture"],
@@ -28,7 +37,7 @@ const projects: Project[] = [
     github: "https://github.com/ilyfauzan/CegahGrooming",
   },
   {
-    id: 2,
+    id: 3,
     title: "EcoActivity",
     description: "Aplikasi yang memberikan rekomendasi aktivitas berdasarkan kondisi cuaca langsung (Weather API) yang dipadukan dengan model klasifikasi machine learning.",
     tech: ["Python", "Machine Learning", "REST API", "Weather API"],
@@ -37,7 +46,7 @@ const projects: Project[] = [
     github: "https://github.com/ilyfauzan/EcoActivity",
   },
   {
-    id: 3,
+    id: 4,
     title: "Zolve Digital",
     description: "Platform web penyedia format dan template kerja administratif terstruktur untuk mempercepat pembuatan dokumen operasional secara efisien dan rapi.",
     tech: ["HTML5", "CSS3", "JavaScript", "Responsive UI"],
@@ -46,7 +55,7 @@ const projects: Project[] = [
     github: "https://github.com/ilyfauzan/ZolveDigital",
   },
   {
-    id: 4,
+    id: 5,
     title: "TrekkerTech",
     description: "Sistem web rekomendasi pariwisata yang memudahkan wisatawan menjelajahi destinasi liburan beserta fasilitas, ulasan, dan detail akses lokasi.",
     tech: ["JavaScript", "Web Application", "UI/UX Implementation"],
@@ -55,7 +64,7 @@ const projects: Project[] = [
     github: "https://github.com/ilyfauzan/TrekkerTech",
   },
   {
-    id: 5,
+    id: 6,
     title: "Mini Ecommerce",
     description: "Aplikasi belanja berbasis web menggunakan arsitektur MVC Laravel dengan manajemen katalog produk, sesi keranjang belanja, dan sistem checkout.",
     tech: ["Laravel", "PHP", "MySQL", "Bootstrap"],
@@ -64,7 +73,7 @@ const projects: Project[] = [
     github: "https://github.com/ilyfauzan/Mini-Ecommerce",
   },
   {
-    id: 6,
+    id: 7,
     title: "Landing Page NFT",
     description: "Antarmuka landing page responsif bertema Web3 yang menyajikan pengenalan ekosistem NFT serta tata cara pemesanan aset digital secara terarah.",
     tech: ["HTML5", "CSS3", "JavaScript"],
