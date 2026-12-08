@@ -20,7 +20,7 @@ export default function About() {
           {/* Left: Bio info */}
           <div className="md:col-span-7 space-y-5 text-[#FCF1D0]/80 leading-relaxed text-sm sm:text-base">
             <p>
-              Halo, saya <span className="text-[#FCF1D0] font-semibold">Ahmad Fauzhan</span>, mahasiswa S1 Sistem Informasi Universitas Hasanuddin angkatan 2022 (IPK 3.78) yang berdomisili di Makassar, Sulawesi Selatan.
+              Halo, saya <span className="text-[#FCF1D0] font-semibold">Ahmad Fauzhan</span>, mahasiswa S1 Sistem Informasi Universitas Hasanuddin angkatan 2022 (IPK 3.74) yang berdomisili di Makassar, Sulawesi Selatan.
             </p>
             <p>
               Fokus utama saya adalah perancangan antarmuka web (front-end development), integrasi REST API, dan perpaduan antarmuka dengan teknologi kecerdasan buatan serta sistem berbasis data.
@@ -66,7 +66,7 @@ export default function About() {
           </div>
           <div className="p-4 rounded-lg bg-[#010736]/60 border border-[#22396F]/40">
             <p className="text-xs text-[#FCF1D0]/60 uppercase font-mono">Indeks Prestasi Kumulatif</p>
-            <p className="text-xl font-bold text-[#FCF1D0] mt-1">3.78</p>
+            <p className="text-xl font-bold text-[#FCF1D0] mt-1">3.74</p>
             <p className="text-xs text-[#FCF1D0]/70 mt-0.5">Skala 4.00</p>
           </div>
           <div className="p-4 rounded-lg bg-[#010736]/60 border border-[#22396F]/40">

@@ -16,6 +16,7 @@ const roles = [
 export default function Hero() {
   const socialLinks = [
     { icon: GithubIcon, href: "https://github.com/ilyfauzan/", label: "GitHub" },
+    { icon: LinkedinIcon, href: "https://www.linkedin.com/in/ahmadfauzhanramadhanb/", label: "LinkedIn" },
     { icon: InstagramIcon, href: "https://www.instagram.com/znfaauzan", label: "Instagram" },
     { icon: Mail, href: "mailto:ahmdfauzanrr@gmail.com", label: "Email" },
   ];

@@ -42,6 +42,11 @@ export default function Contact() {
       href: null,
     },
     {
+      label: "LinkedIn",
+      value: "linkedin.com/in/ahmadfauzhanramadhanb",
+      href: "https://www.linkedin.com/in/ahmadfauzhanramadhanb/",
+    },
+    {
       label: "GitHub",
       value: "github.com/ilyfauzan",
       href: "https://github.com/ilyfauzan/",

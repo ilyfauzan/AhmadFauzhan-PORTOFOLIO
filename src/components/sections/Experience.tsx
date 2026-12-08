@@ -25,8 +25,8 @@ const experiences: ExperienceItem[] = [
     company: "Universitas Hasanuddin (Unhas)",
     duration: "2022 – 2026",
     description:
-      "Menempuh pendidikan sarjana Sistem Informasi dengan IPK 3.78. Mendalami rekayasa web, manajemen basis data, algoritma machine learning, serta tata kelola sistem informasi.",
-    tags: ["Sistem Informasi", "IPK 3.78", "Universitas Hasanuddin", "Makassar"],
+      "Menempuh pendidikan sarjana Sistem Informasi dengan IPK 3.74. Mendalami rekayasa web, manajemen basis data, algoritma machine learning, serta tata kelola sistem informasi.",
+    tags: ["Sistem Informasi", "IPK 3.74", "Universitas Hasanuddin", "Makassar"],
   },
   {
     role: "Front End & Web Project Developer",

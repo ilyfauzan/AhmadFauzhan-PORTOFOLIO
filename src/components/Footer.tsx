@@ -1,7 +1,7 @@
 "use client";
 
 import { Mail } from "lucide-react";
-import { GithubIcon, InstagramIcon } from "./SocialIcons";
+import { GithubIcon, LinkedinIcon, InstagramIcon } from "./SocialIcons";
 
 const navLinks = [
   { href: "#about", label: "Tentang" },
@@ -13,6 +13,7 @@ const navLinks = [
 
 const socials = [
   { icon: GithubIcon, href: "https://github.com/ilyfauzan/", label: "GitHub" },
+  { icon: LinkedinIcon, href: "https://www.linkedin.com/in/ahmadfauzhanramadhanb/", label: "LinkedIn" },
   { icon: InstagramIcon, href: "https://www.instagram.com/znfaauzan", label: "Instagram" },
   { icon: Mail, href: "mailto:ahmdfauzanrr@gmail.com", label: "Email" },
 ];
