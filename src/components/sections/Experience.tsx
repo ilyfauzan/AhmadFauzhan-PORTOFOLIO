@@ -14,7 +14,7 @@ const experiences: ExperienceItem[] = [
     role: "Coding Camp Front-End and Back-End Developer",
     division: "Teknologi Informasi dan Komunikasi",
     company: "Dicoding x DBS Foundation",
-    duration: "Februari 2025 – Juni 2025",
+    duration: "Februari 2025 – Juli 2025",
     description:
       "Program pelatihan intensif rekayasa perangkat lunak modern untuk menguasai kompetensi front-end dan back-end web development sesuai standar industri teknologi.",
     tags: ["Front-End", "Back-End", "Dicoding", "DBS Foundation", "Web Engineering"],

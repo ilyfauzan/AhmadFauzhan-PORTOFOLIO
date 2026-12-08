@@ -54,7 +54,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 bg-[#0D1C42]/50 border-b border-[#22396F]/30">
+    <section id="contact" className="py-20 bg-[#010736] border-b border-[#22396F]/30">
       <div className="max-w-6xl mx-auto px-6">
         <div className="mb-12">
           <p className="text-xs uppercase tracking-widest text-[#FCF1D0]/60 mb-2 font-mono">Komunikasi &amp; Kolaborasi</p>

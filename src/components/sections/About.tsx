@@ -31,8 +31,8 @@ export default function About() {
 
             <div className="pt-3">
               <a
-                href="/cv.pdf"
-                download
+                href="/CV%20FAUZHAN.pdf"
+                download="CV FAUZHAN.pdf"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#FCF1D0] text-[#010736] text-sm font-semibold rounded-lg hover:bg-[#22396F] hover:text-[#FCF1D0] transition-colors"
               >
                 <Download size={15} />
