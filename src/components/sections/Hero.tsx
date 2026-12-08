@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon, InstagramIcon } from "../SocialIcons";
 import ParticlesBackground from "../ParticlesBackground";
@@ -15,13 +14,36 @@ const taglines = [
 
 export default function Hero() {
   const [taglineIndex, setTaglineIndex] = useState(0);
+  const [displayedText, setDisplayedText] = useState("");
+  const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
-    const interval = setInterval(() => {
+    const current = taglines[taglineIndex];
+
+    if (!isDeleting && displayedText === current) {
+      const pause = setTimeout(() => setIsDeleting(true), 2000);
+      return () => clearTimeout(pause);
+    }
+
+    if (isDeleting && displayedText === "") {
+      setIsDeleting(false);
       setTaglineIndex((prev) => (prev + 1) % taglines.length);
-    }, 4000);
-    return () => clearInterval(interval);
-  }, []);
+      return;
+    }
+
+    const timeout = setTimeout(
+      () => {
+        setDisplayedText((prev) =>
+          isDeleting
+            ? current.slice(0, prev.length - 1)
+            : current.slice(0, prev.length + 1)
+        );
+      },
+      isDeleting ? 22 : 40
+    );
+
+    return () => clearTimeout(timeout);
+  }, [displayedText, isDeleting, taglineIndex]);
   const socialLinks = [
     { icon: GithubIcon, href: "https://github.com/ilyfauzan/", label: "GitHub" },
     { icon: LinkedinIcon, href: "https://www.linkedin.com/in/ahmadfauzhanramadhanb/", label: "LinkedIn" },
@@ -54,18 +76,13 @@ export default function Hero() {
         </p>
 
         <div className="min-h-[3.75rem] sm:min-h-[3rem] flex items-center justify-center max-w-2xl mx-auto mb-8">
-          <AnimatePresence mode="wait">
-            <motion.p
-              key={taglineIndex}
-              initial={{ opacity: 0, y: 6 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -6 }}
-              transition={{ duration: 0.35, ease: "easeInOut" }}
-              className="text-sm sm:text-base text-[#FCF1D0]/70 leading-relaxed"
-            >
-              {taglines[taglineIndex]}
-            </motion.p>
-          </AnimatePresence>
+          <p className="text-sm sm:text-base text-[#FCF1D0]/70 leading-relaxed">
+            {displayedText}
+            <span
+              aria-hidden="true"
+              className="inline-block w-[2px] h-4 bg-[#FCF1D0]/70 ml-1 align-middle animate-pulse"
+            />
+          </p>
         </div>
 
         {/* Action buttons */}
